@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C. Pooja | Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #007BFF; /* Blue background */
+      color: white;
+    }
+
+    header {
+      background: #004aad; /* Darker blue for header */
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #ffeb3b; /* Yellow title for contrast */
+    }
+
+    nav {
+      background: #0056b3; /* Blue navbar */
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      margin: 5px 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ffeb3b;
+    }
+
+    section {
+      padding: 50px;
+      text-align: center;
+      background: #007BFF; /* Blue background */
+      border-bottom: 2px solid #004aad;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      font-size: 2em;
+      color: #ffeb3b; /* Yellow headings */
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      font-size: 1.2em;
+      margin: 10px 0;
+    }
+
+    footer {
+      background: #003580;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>C. Pooja</h1>
+    <p>B.Sc Computer Science | Arcot Sri Mahaalakshmi Women’s College, Villapakkam</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I am <b>C. Pooja</b>, a B.Sc Computer Science student at 
+      <i>Arcot Sri Mahaalakshmi Women’s College, Villapakkam</i>. 
+      I enjoy learning, creating, and exploring new opportunities in technology.</p>
+  </section>
+
+  <section id="hobbies">
+    <h2>My Hobbies</h2>
+    <ul>
+      <li>✍️ Writing</li>
+      <li>📖 Reading</li>
+      <li>🎤 Singing</li>
+      <li>🍳 Cooking</li>
+      <li>💃 Dancing</li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>My Skills</h2>
+    <ul>
+      <li>💻 HTML, CSS, JavaScript</li>
+      <li>⚙️ C, C++</li>
+      <li>☕ Java</li>
+      <li>🐍 Python (Basics)</li>
+      <li>🗄️ SQL & Databases</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <p>Here are some projects I have worked on:</p>
+    <ul>
+      <li>🌐 Personal Portfolio Website</li>
+      <li>📊 Student Database Management (SQL + Java)</li>
+      <li>🕹️ Mini Games using Python</li>
+      <li>📱 Simple Calculator App</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:your-email@example.com" style="color:yellow;">your-email@example.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 C. Pooja | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Smooth scrolling effect
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener("click", function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+          behavior: "smooth"
+        });
+      });
+    });
+  </script>
+</body>
+</html>
